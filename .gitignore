@@ -1,0 +1,16 @@
+.ipynb-checkpoints
+dsesm/data
+*.geojson
+*.nc
+*.tiff
+*.tif
+*.html
+*.png
+dsesm/tmp/
+dsesm/_build/
+dsesm/*.csv
+*cleared.ipynb
+data
+
+# MyST build outputs
+_build
